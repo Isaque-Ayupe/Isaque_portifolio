@@ -128,7 +128,7 @@ const ProjectSection: React.FC<ProjectSectionProps> = ({
     >
       <div className="container mx-auto px-6 relative z-10">
         <div className={`grid md:grid-cols-2 gap-16 items-center ${reverse ? 'md:flex-row-reverse' : ''}`}>
-          
+
           {/* Photo Section */}
           <motion.div
             ref={photoRef}
@@ -253,21 +253,21 @@ export function Projects() {
       <ProjectSection
         name="Condomananger"
         category="Full Stack"
-        description="Um sistema de gerenciamento de condominio completo, A fim de trazer Tecnlogia para sua moradia"
+        description="Um sistema de gerenciamento de condomínio completo, A fim de trazer Tecnlogia para sua moradia"
         photoUrl="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&h=800&fit=crop"
-        Linkgithub = "https://github.com/Isaque-Ayupe/Condomanger"
+        Linkgithub="https://github.com/Isaque-Ayupe/Condomanger"
       />
       <ProjectSection
         name="Jarvis"
         category="AI & Tools"
-        description="Agente de IA para auxilio em codigo, utilizando comandos de voz."
+        description="Agente de IA para auxílio em código, utilizando comandos de voz."
         photoUrl="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&h=800&fit=crop"
         reverse
       />
       <ProjectSection
         name="Portifolio Arquiteta"
         category="Web Design"
-        description="Um portifolio para mostrar projetos e meio de contatos para uma arquiteta."
+        description="Um portifólio para mostrar projetos e meio de contatos para uma arquiteta."
         photoUrl="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=800&fit=crop"
       />
     </div>

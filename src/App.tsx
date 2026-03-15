@@ -15,7 +15,7 @@ export default function App() {
       content: (
         <div>
           <p className="text-gray-300 text-sm md:text-base font-normal mb-8">
-            Analista de suporte, auxiliando em análise de requisitos de correção/modificação, além de realizar scripts para manutenção de banco de dados Fire bird, na empresa VITUA SOFTWARE.
+            Analista de implantação, auxiliando em análise de requisitos de correção/modificação, além de realizar scripts para manutenção de banco de dados Fire bird, na empresa VITUA SOFTWARE.
           </p>
           <div className="grid grid-cols-2 gap-4">
             <img
